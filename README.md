@@ -111,3 +111,7 @@ Ten minutes to the ground; the understanding takes as long as it takes.
 - [SHOWCASE.md](SHOWCASE.md) — twelve stones worth showing
 - [CHARTER.md](CHARTER.md) — the warden's charter, explained plainly
 - [LICENSE](LICENSE) — CC0; take the pattern and build
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
